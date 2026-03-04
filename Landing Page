@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI Disaster Detection</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DISASTER AI</div>
+
+<nav>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/admin">Admin Login</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>AI DISASTER DETECTION</h1>
+
+<h2>& PREVENTION SYSTEM</h2>
+
+<p>
+Leveraging artificial intelligence and real-time monitoring
+to predict and detect disasters.
+</p>
+
+<div class="buttons">
+
+<a href="/dashboard" class="btn">Explore System</a>
+
+<a href="/dashboard" class="btn-outline">Live Dashboard</a>
+
+</div>
+
+</section>
+
+</body>
+</html>
