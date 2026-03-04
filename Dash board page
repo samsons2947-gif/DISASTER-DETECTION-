@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Mission Control</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>MISSION CONTROL</h2>
+
+<nav>
+
+<a href="/">Home</a>
+<a href="/admin">Admin</a>
+
+</nav>
+
+</header>
+
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Risk Level</h3>
+<p id="risk">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Active Alerts</h3>
+<p id="alerts">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>AI Prediction</h3>
+<p id="prediction">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Areas Monitored</h3>
+<p id="areas">--</p>
+
+</div>
+
+</div>
+
+
+<h2 class="section-title">Live Alerts</h2>
+
+<div id="alertsList"></div>
+
+
+<h2 class="section-title">Disaster Map</h2>
+
+<div id="map"></div>
+
+
+<h2 class="section-title">Disaster Trends</h2>
+
+<canvas id="chart"></canvas>
+
+<script src="/static/js/script.js"></script>
+
+</body>
+</html>
