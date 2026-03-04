@@ -1,0 +1,56 @@
+
+from flask import Flask, render_template, jsonify
+import random
+import datetime
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return render_template("index.html")
+
+@app.route("/dashboard")
+def dashboard():
+    return render_template("dashboard.html")
+
+@app.route("/admin")
+def admin():
+    return render_template("admin.html")
+
+@app.route("/api/dashboard")
+def dashboard_data():
+
+    data = {
+
+        "risk_level": random.randint(60,90),
+
+        "alerts": random.randint(2,8),
+
+        "prediction": round(random.uniform(60,90),2),
+
+        "areas": random.randint(200,300),
+
+        "alerts_list":[
+
+        {
+        "type":"Flood",
+        "level":"High",
+        "location":"Kolkata, West Bengal",
+        "time":str(datetime.datetime.now())
+        },
+
+        {
+        "type":"Fire",
+        "level":"Medium",
+        "location":"Bangalore Tech Park",
+        "time":str(datetime.datetime.now())
+        }
+
+        ]
+
+    }
+
+    return jsonify(data)
+
+if __name__ == "__main__":
+    app.run(debug=True)
